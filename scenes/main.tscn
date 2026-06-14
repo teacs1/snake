@@ -1,0 +1,65 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0m2lqjbum1j4"]
+
+[ext_resource type="Script" path="res://scripts/game_manager.gd" id="1_xbsyj"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_xbsyj")
+
+[node name="GridBg" type="ColorRect" parent="."]
+position = Vector2(38, 98)
+size = Vector2(804, 604)
+color = Color(0.08, 0.18, 0.08, 1)
+
+[node name="SnakeContainer" type="Node2D" parent="."]
+
+[node name="FoodSprite" type="ColorRect" parent="."]
+position = Vector2(40, 100)
+size = Vector2(40, 40)
+color = Color(1, 0, 0, 1)
+visible = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="TitleLabel" type="Label" parent="CanvasLayer"]
+offset_left = 40.0
+offset_top = 5.0
+offset_right = 400.0
+offset_bottom = 30.0
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.5, 0.8, 0.5, 1)
+text = "贪吃蛇 Snake"
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer"]
+offset_left = 40.0
+offset_top = 33.0
+offset_right = 400.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_color = Color(0.9, 0.9, 0.9, 1)
+text = "Score: 0"
+
+[node name="StartLabel" type="Label" parent="CanvasLayer"]
+offset_left = 40.0
+offset_top = 65.0
+offset_right = 500.0
+offset_bottom = 95.0
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+text = "按方向键 / WASD 开始游戏"
+
+[node name="GameOverLabel" type="Label" parent="CanvasLayer"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -60.0
+offset_right = 180.0
+offset_bottom = 60.0
+theme_override_font_sizes/font_size = 28
+theme_override_colors/font_color = Color(1, 0.3, 0.3, 1)
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+visible = false
